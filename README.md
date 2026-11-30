@@ -9,4 +9,4 @@ Milestone 2 was uploaded on November 25, 20226.
 
 Milestones 3-5 were uploaded on November 26, 2026.
 
-Milestone 6 and 7 were uploaded on November 27, 2026.
+Milestones 6 and 7 were uploaded on November 27, 2026.

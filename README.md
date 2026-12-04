@@ -12,3 +12,27 @@ Milestone 2 was uploaded on November 25, 20226.
 Milestones 3-5 were uploaded on November 26, 2026.
 
 Milestones 6 and 7 were uploaded on November 27, 2026.
+
+Milestone 8 was added on December 4, 2026.
+
+## Security Setup
+
+Before running the security script, replace:
+
+```text
+<SET_PASSWORD_HERE>
+```
+
+with a secure password in:
+
+```text
+sql/08_security.sql
+```
+
+Then execute:
+
+```bash
+sudo mysql < sql/08_security.sql
+```
+
+to create the database users and permissions.

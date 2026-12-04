@@ -17,7 +17,7 @@ Milestone 8 was added on December 4, 2026.
 
 ## Security Setup
 
-Security script has to be run on its own. Before running the security script, replace:
+Security script has to be adjusted. Before running the security script, replace:
 
 ```text
 <SET_PASSWORD_HERE>
